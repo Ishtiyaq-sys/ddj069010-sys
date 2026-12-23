@@ -19,7 +19,7 @@ I like building practical developer tools: local AI and RAG systems, small langu
 
 ### 🛠️ Tech stack
 
-- **Languages:** Python, JavaScript, TypeScript, Bash, C++
+- **Languages:** Python, JavaScript, TypeScript, Bash
 - **AI / ML:** PyTorch, transformers from scratch (RoPE, GQA, SwiGLU), RL alignment (GRPO, DPO), RAG, Ollama, FAISS
 - **Backend and web:** FastAPI, Flask, Node.js, Express, React, MongoDB, SQLite
 - **Tools:** Linux, Git, Docker, FFmpeg, Pandoc
